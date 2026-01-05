@@ -4,11 +4,9 @@
     <meta charset="UTF-8">
     <title>Voltune Digital – AI die AI’s bouwt</title>
 
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Roboto&display=swap" rel="stylesheet">
 
     <style>
-        /* -------- BASIS STIJLEN -------- */
         body {
             margin: 0;
             font-family: 'Roboto', sans-serif;
@@ -25,31 +23,18 @@
             padding: 60px 80px;
         }
 
-        /* -------- HEADER -------- */
         header {
-            background-color: #FFFFFF;
+            background-color: white;
             padding: 20px 80px;
             display: flex;
-            align-items: center;
             justify-content: space-between;
             border-bottom: 1px solid #E5E7EB;
         }
 
-        .logo {
-            font-size: 24px;
-            font-weight: 700;
-            color: #1E90FF;
-        }
-
         nav a {
             margin: 0 15px;
-            text-decoration: none;
             color: #1E90FF;
-            font-weight: 500;
-        }
-
-        nav a:hover {
-            color: #00CED1;
+            text-decoration: none;
         }
 
         .cta-button {
@@ -58,81 +43,25 @@
             padding: 10px 20px;
             border-radius: 5px;
             text-decoration: none;
-            font-weight: bold;
+            cursor: pointer;
         }
 
-        /* -------- HERO -------- */
-        .hero {
-            background-color: #FFFFFF;
-            text-align: center;
-        }
-
-        .hero h1 {
-            font-size: 40px;
-        }
-
-        .hero p {
-            font-size: 18px;
-            max-width: 700px;
-            margin: 20px auto;
-        }
-
-        /* -------- STAPPENPLAN -------- */
-        .steps {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-        }
-
-        .step {
+        .box {
             background: white;
             padding: 20px;
             border-radius: 8px;
             border: 1px solid #E5E7EB;
-            text-align: center;
+            margin-bottom: 20px;
         }
 
-        /* -------- DIENSTEN / PRIJZEN -------- */
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
+        select, button {
+            padding: 10px;
+            width: 100%;
+            margin-top: 10px;
         }
 
-        .card {
-            background: white;
-            padding: 20px;
-            border-radius: 8px;
-            border: 1px solid #E5E7EB;
-            text-align: center;
-        }
-
-        .price {
-            font-size: 24px;
-            color: #1E90FF;
-            font-weight: bold;
-        }
-
-        /* -------- DASHBOARD -------- */
-        .dashboard {
-            background-color: #FFFFFF;
-        }
-
-        .dashboard-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
-
-        .dashboard-box {
-            border: 1px solid #E5E7EB;
-            padding: 20px;
-            border-radius: 8px;
-        }
-
-        /* -------- FOOTER -------- */
         footer {
-            background-color: #111827;
+            background: #111827;
             color: white;
             text-align: center;
             padding: 30px;
@@ -142,98 +71,75 @@
 
 <body>
 
-<!-- HEADER -->
 <header>
-    <div class="logo">Voltune Digital</div>
+    <strong style="color:#1E90FF;">Voltune Digital</strong>
     <nav>
-        <a href="#home">Home</a>
-        <a href="#over">Over ons</a>
-        <a href="#diensten">Diensten</a>
+        <a href="#bestel">Bestellen</a>
         <a href="#dashboard">Dashboard</a>
     </nav>
-    <a class="cta-button" href="#">Bestel AI</a>
 </header>
 
-<!-- HERO -->
-<section class="hero" id="home">
-    <h1>Een AI die AI’s bouwt</h1>
-    <p>
-        Voltune Digital maakt AI toegankelijk, overzichtelijk en betaalbaar
-        voor kleine en middelgrote bedrijven.
-    </p>
-</section>
-
-<!-- STAPPENPLAN -->
 <section>
-    <h2>Hoe het werkt</h2>
-    <div class="steps">
-        <div class="step">
-            <h3>Stap 1</h3>
-            <p>AI aanvragen (Chatten, Analyseren of Assisteren)</p>
-        </div>
-        <div class="step">
-            <h3>Stap 2</h3>
-            <p>AI wordt automatisch aangemaakt</p>
-        </div>
-        <div class="step">
-            <h3>Stap 3</h3>
-            <p>AI wordt getraind met restricties</p>
-        </div>
-        <div class="step">
-            <h3>Stap 4</h3>
-            <p>Oplevering van AI + trainingsbestand</p>
-        </div>
-    </div>
+    <h1>Een AI die AI’s bouwt</h1>
+    <p>Toegankelijke en betaalbare AI voor kleine en middelgrote bedrijven.</p>
 </section>
 
-<!-- DIENSTEN / PRIJZEN -->
-<section id="diensten">
-    <h2>Kostenmodel</h2>
-    <div class="cards">
-        <div class="card">
-            <h3>Kleine AI</h3>
-            <p class="price">$10</p>
-        </div>
-        <div class="card">
-            <h3>Geavanceerde AI</h3>
-            <p class="price">$50</p>
-        </div>
-        <div class="card">
-            <h3>Kleine training</h3>
-            <p class="price">$40</p>
-        </div>
-        <div class="card">
-            <h3>Grote training</h3>
-            <p class="price">$100</p>
-        </div>
+<!-- BESTELFORMULIER -->
+<section id="bestel">
+    <h2>AI bestellen</h2>
+
+    <div class="box">
+        <label>Type AI</label>
+        <select id="aiType">
+            <option value="10">Kleine AI ($10)</option>
+            <option value="50">Geavanceerde AI ($50)</option>
+        </select>
+
+        <label>Training</label>
+        <select id="trainingType">
+            <option value="0">Geen training ($0)</option>
+            <option value="40">Kleine training ($40)</option>
+            <option value="100">Grote training ($100)</option>
+        </select>
+
+        <button class="cta-button" onclick="bestelAI()">Bestel AI</button>
     </div>
-    <p>Combinaties zijn mogelijk.</p>
 </section>
 
 <!-- DASHBOARD -->
-<section class="dashboard" id="dashboard">
-    <h2>Dashboard overzicht</h2>
-    <div class="dashboard-grid">
-        <div class="dashboard-box">
-            <h3>Mijn AI’s</h3>
-            <p>Overzicht van aangeschafte AI’s</p>
-        </div>
-        <div class="dashboard-box">
-            <h3>Training status</h3>
-            <p>Inzien of training loopt of klaar is</p>
-        </div>
-        <div class="dashboard-box">
-            <h3>Aankopen</h3>
-            <p>Nieuwe AI’s en trainingen kopen</p>
-        </div>
+<section id="dashboard">
+    <h2>Dashboard</h2>
+
+    <div class="box">
+        <p><strong>AI type:</strong> <span id="dashAI">Nog geen</span></p>
+        <p><strong>Training:</strong> <span id="dashTraining">Nog geen</span></p>
+        <p><strong>Totaalprijs:</strong> $<span id="dashPrijs">0</span></p>
     </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
-    <p>Voltune Digital © 2026</p>
-    <p>contact@voltunedigital.ai</p>
+    Voltune Digital © 2026
 </footer>
+
+<!-- JAVASCRIPT -->
+<script>
+    function bestelAI() {
+        const aiSelect = document.getElementById("aiType");
+        const trainingSelect = document.getElementById("trainingType");
+
+        const aiPrijs = parseInt(aiSelect.value);
+        const trainingPrijs = parseInt(trainingSelect.value);
+
+        const aiNaam = aiSelect.options[aiSelect.selectedIndex].text;
+        const trainingNaam = trainingSelect.options[trainingSelect.selectedIndex].text;
+
+        const totaal = aiPrijs + trainingPrijs;
+
+        document.getElementById("dashAI").innerText = aiNaam;
+        document.getElementById("dashTraining").innerText = trainingNaam;
+        document.getElementById("dashPrijs").innerText = totaal;
+    }
+</script>
 
 </body>
 </html>
