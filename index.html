@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Voltune Digital – AI die AI’s bouwt</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Roboto&display=swap" rel="stylesheet">
+
+    <style>
+        /* -------- BASIS STIJLEN -------- */
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #F8F9FA;
+            color: #4B5563;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: #111827;
+        }
+
+        section {
+            padding: 60px 80px;
+        }
+
+        /* -------- HEADER -------- */
+        header {
+            background-color: #FFFFFF;
+            padding: 20px 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1E90FF;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #1E90FF;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #00CED1;
+        }
+
+        .cta-button {
+            background-color: #FF7F50;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* -------- HERO -------- */
+        .hero {
+            background-color: #FFFFFF;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 20px auto;
+        }
+
+        /* -------- STAPPENPLAN -------- */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .step {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #E5E7EB;
+            text-align: center;
+        }
+
+        /* -------- DIENSTEN / PRIJZEN -------- */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #E5E7EB;
+            text-align: center;
+        }
+
+        .price {
+            font-size: 24px;
+            color: #1E90FF;
+            font-weight: bold;
+        }
+
+        /* -------- DASHBOARD -------- */
+        .dashboard {
+            background-color: #FFFFFF;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .dashboard-box {
+            border: 1px solid #E5E7EB;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        /* -------- FOOTER -------- */
+        footer {
+            background-color: #111827;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">Voltune Digital</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#over">Over ons</a>
+        <a href="#diensten">Diensten</a>
+        <a href="#dashboard">Dashboard</a>
+    </nav>
+    <a class="cta-button" href="#">Bestel AI</a>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <h1>Een AI die AI’s bouwt</h1>
+    <p>
+        Voltune Digital maakt AI toegankelijk, overzichtelijk en betaalbaar
+        voor kleine en middelgrote bedrijven.
+    </p>
+</section>
+
+<!-- STAPPENPLAN -->
+<section>
+    <h2>Hoe het werkt</h2>
+    <div class="steps">
+        <div class="step">
+            <h3>Stap 1</h3>
+            <p>AI aanvragen (Chatten, Analyseren of Assisteren)</p>
+        </div>
+        <div class="step">
+            <h3>Stap 2</h3>
+            <p>AI wordt automatisch aangemaakt</p>
+        </div>
+        <div class="step">
+            <h3>Stap 3</h3>
+            <p>AI wordt getraind met restricties</p>
+        </div>
+        <div class="step">
+            <h3>Stap 4</h3>
+            <p>Oplevering van AI + trainingsbestand</p>
+        </div>
+    </div>
+</section>
+
+<!-- DIENSTEN / PRIJZEN -->
+<section id="diensten">
+    <h2>Kostenmodel</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Kleine AI</h3>
+            <p class="price">$10</p>
+        </div>
+        <div class="card">
+            <h3>Geavanceerde AI</h3>
+            <p class="price">$50</p>
+        </div>
+        <div class="card">
+            <h3>Kleine training</h3>
+            <p class="price">$40</p>
+        </div>
+        <div class="card">
+            <h3>Grote training</h3>
+            <p class="price">$100</p>
+        </div>
+    </div>
+    <p>Combinaties zijn mogelijk.</p>
+</section>
+
+<!-- DASHBOARD -->
+<section class="dashboard" id="dashboard">
+    <h2>Dashboard overzicht</h2>
+    <div class="dashboard-grid">
+        <div class="dashboard-box">
+            <h3>Mijn AI’s</h3>
+            <p>Overzicht van aangeschafte AI’s</p>
+        </div>
+        <div class="dashboard-box">
+            <h3>Training status</h3>
+            <p>Inzien of training loopt of klaar is</p>
+        </div>
+        <div class="dashboard-box">
+            <h3>Aankopen</h3>
+            <p>Nieuwe AI’s en trainingen kopen</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Voltune Digital © 2026</p>
+    <p>contact@voltunedigital.ai</p>
+</footer>
+
+</body>
+</html>
